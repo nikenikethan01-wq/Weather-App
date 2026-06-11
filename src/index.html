@@ -1,11 +1,259 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Template</title>
-</head>
-<body>
-    <h1>Template</h1>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>Weather App</title>
+  </head>
+  <body>
+    <main>
+      <div id="app">
+        <!-- HEADER -->
+        <div class="title-container">
+          <h1>Weather App</h1>
+          <label class="switch">
+            <input type="checkbox" id="toogleSwitch" />
+            <span class="slider"></span>
+          </label>
+        </div>
+
+        <!-- SEARCH-BAR -->
+        <div class="search-bar">
+          <form class="search-form">
+            <input
+              id="user-input"
+              class="user-input"
+              type="text"
+              placeholder="Search weather by city"
+            />
+            <i class="fa-solid fa-x"></i>
+            <button class="search-btn">Search</button>
+          </form>
+          <button class="location-btn">
+            <i class="fa-solid fa-location-dot"></i>
+          </button>
+        </div>
+
+        <!-- city-container -->
+        <div id="city-container">
+          <div class="city-info">
+            <h1></h1>
+            <div>
+              <p></p>
+              <span></span>
+            </div>
+          </div>
+          <div class="city-temp">
+            <h2></h2>
+            <div>
+              <p></p>
+              <span></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- HOURLY -->
+        <p class="hourly-title">Hourly Updates</p>
+        <div id="hourly">
+          <!-- HOURLY CONTENT -->
+        </div>
+
+        <!-- WEEKLY -->
+        <p class="weekly-title">Weekly Updates</p>
+        <div id="weekly">
+          <!-- WEEKLY CONTENT -->
+        </div>
+        <!-- CURRENT CONDITIONS -->
+        <p class="conditions-title">Current Conditions</p>
+        <div id="current-conditions">
+          <!-- CURRENT CONTENT -->
+        </div>
+        <!-- TOP CITITES -->
+        <p class="top-cities-title">Top Cities</p>
+        <div id="top-cities">
+          <!-- TOP-CITIES-CONTENT -->
+        </div>
+      </div>
+      <div id="loading-screen">
+        <div class="spinner"></div>
+      </div>
+    </main>
+    <!-- HOURLY TEMPLATE -->
+    <template class="hourly-template">
+      <div class="hourly-container">
+        <h2></h2>
+        <img />
+        <p></p>
+      </div>
+    </template>
+    <!-- WEEKLY TEMPLATE -->
+    <template class="weekly-template">
+      <div class="weekly-container">
+        <div class="week-day">
+          <h2></h2>
+          <span></span>
+        </div>
+        <img />
+        <div class="week-report">
+          <p></p>
+          <span></span>
+        </div>
+      </div>
+    </template>
+    <!-- CONDITIONS TEMPLATE -->
+    <template class="conditions-template">
+      <div class="conditions-container">
+        <h2></h2>
+        <img />
+        <h3></h3>
+        <p></p>
+      </div>
+    </template>
+    <!-- TOP-CITIES TEMPLATE -->
+    <template class="top-cities-template">
+      <div class="top-cities-container">
+        <h2></h2>
+        <img />
+        <p></p>
+        <span></span>
+      </div>
+    </template>
+    <!-- LOADING SCREEN -->
+    <template id="loading-template">
+      <div class="loading-screen">
+        <div class="loading-spinner">
+          <!-- Your animated SVG -->
+          <svg width="60" height="60" viewBox="0 0 38 38">
+            <g transform="translate(19 19)">
+              <g transform="rotate(0)">
+                <circle cx="0" cy="12" r="3" fill="#000000" opacity="0.125">
+                  <animate
+                    attributeName="opacity"
+                    from="0.125"
+                    to="0.125"
+                    dur="1.2s"
+                    begin="0s"
+                    repeatCount="indefinite"
+                    keyTimes="0;1"
+                    values="1;0.125"
+                  ></animate>
+                </circle>
+              </g>
+              <g transform="rotate(45)">
+                <circle cx="0" cy="12" r="3" fill="#000000" opacity="0.25">
+                  <animate
+                    attributeName="opacity"
+                    from="0.25"
+                    to="0.25"
+                    dur="1.2s"
+                    begin="0.15s"
+                    repeatCount="indefinite"
+                    keyTimes="0;1"
+                    values="1;0.25"
+                  ></animate>
+                </circle>
+              </g>
+              <g transform="rotate(90)">
+                <circle cx="0" cy="12" r="3" fill="#000000" opacity="0.375">
+                  <animate
+                    attributeName="opacity"
+                    from="0.375"
+                    to="0.375"
+                    dur="1.2s"
+                    begin="0.3s"
+                    repeatCount="indefinite"
+                    keyTimes="0;1"
+                    values="1;0.375"
+                  ></animate>
+                </circle>
+              </g>
+              <g transform="rotate(135)">
+                <circle cx="0" cy="12" r="3" fill="#000000" opacity="0.5">
+                  <animate
+                    attributeName="opacity"
+                    from="0.5"
+                    to="0.5"
+                    dur="1.2s"
+                    begin="0.44999999999999996s"
+                    repeatCount="indefinite"
+                    keyTimes="0;1"
+                    values="1;0.5"
+                  ></animate>
+                </circle>
+              </g>
+              <g transform="rotate(180)">
+                <circle cx="0" cy="12" r="3" fill="#000000" opacity="0.625">
+                  <animate
+                    attributeName="opacity"
+                    from="0.625"
+                    to="0.625"
+                    dur="1.2s"
+                    begin="0.6s"
+                    repeatCount="indefinite"
+                    keyTimes="0;1"
+                    values="1;0.625"
+                  ></animate>
+                </circle>
+              </g>
+              <g transform="rotate(225)">
+                <circle cx="0" cy="12" r="3" fill="#000000" opacity="0.75">
+                  <animate
+                    attributeName="opacity"
+                    from="0.75"
+                    to="0.75"
+                    dur="1.2s"
+                    begin="0.75s"
+                    repeatCount="indefinite"
+                    keyTimes="0;1"
+                    values="1;0.75"
+                  ></animate>
+                </circle>
+              </g>
+              <g transform="rotate(270)">
+                <circle cx="0" cy="12" r="3" fill="#000000" opacity="0.875">
+                  <animate
+                    attributeName="opacity"
+                    from="0.875"
+                    to="0.875"
+                    dur="1.2s"
+                    begin="0.8999999999999999s"
+                    repeatCount="indefinite"
+                    keyTimes="0;1"
+                    values="1;0.875"
+                  ></animate>
+                </circle>
+              </g>
+              <g transform="rotate(315)">
+                <circle cx="0" cy="12" r="3" fill="#000000" opacity="1">
+                  <animate
+                    attributeName="opacity"
+                    from="1"
+                    to="1"
+                    dur="1.2s"
+                    begin="1.05s"
+                    repeatCount="indefinite"
+                    keyTimes="0;1"
+                    values="1;1"
+                  ></animate>
+                </circle>
+              </g>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </template>
+  </body>
 </html>

@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Weather App</title>
+  </head>
+  <body>
+    <main>
+      
+      <div id="app">
+          <div class="title-container">
+            <h1>Weather App</h1>
+            <label class="switch">
+              <input type="checkbox" id="toogleSwitch" />
+              <span class="slider"></span>
+            </label>
+          </div>
+
+         
+          <div class="search-bar">
+            <form class="search-form">
+                <input class="user-input" type="text" placeholder="Search weather by city"/>
+                <i class="fa-solid fa-x"></i>
+                <button class="search-btn">Search</button>
+            </form>
+            <button class="location-btn"><i class="fa-solid fa-location-dot"></i></button>
+          </div>
+
+
+        <!-- city-container -->
+        <div id="city-container">
+
+          <div class="city-info">
+            <h1></h1>
+            <div>
+              <p></p>
+              <span></span>
+            </div>
+          </div>
+
+          <div class="city-temp">
+            <h2>31°</h2>
+            <div>
+              <p>Feels like 34°</p>
+              <span>Cloudy</span>
+            </div>
+          </div>
+
+        </div>
+
+
+
+
+
+        <!-- HOURLY -->
+        <p class="hourly-title">Hourly Updates</p>
+        <div id="hourly">
+          <div class="hourly-container">
+            <h2>Now</h2>
+            <img src="https://cdn.meteocons.com/3.0.0-next.10/svg/fill/clear-day.svg" alt="Weather Icon" />
+            <p>31°</p>
+          </div>
+
+          <div class="hourly-container">
+            <h2>1 PM</h2>
+            <img src="https://cdn.meteocons.com/3.0.0-next.10/svg/fill/clear-night.svg" alt="Weather Icon" />
+            <p>32°</p>
+          </div>
+
+          <div class="hourly-container">
+            <h2>2 PM</h2>
+            <img src="https://cdn.meteocons.com/3.0.0-next.10/svg/fill/drizzle.svg" alt="Weather Icon" />
+            <p>33°</p>
+          </div>
+
+          <div class="hourly-container">
+            <h2>3 PM</h2>
+            <img src="https://cdn.meteocons.com/3.0.0-next.10/svg/fill/mostly-clear-day-rain.svg" alt="Weather Icon" />
+            <p>32°</p>
+          </div>
+
+          <div class="hourly-container">
+            <h2>4 PM</h2>
+            <img src="https://cdn.meteocons.com/3.0.0-next.10/svg/fill/partly-cloudy-day-fog.svg" />
+            <p>31°</p>
+          </div>
+          <div class="hourly-container">
+            <h2>Now</h2>
+            <img src="https://placehold.co/50x50" alt="Weather Icon" />
+            <p>31°</p>
+          </div>
+          <div class="hourly-container">
+            <h2>4 PM</h2>
+            <img src="https://placehold.co/50x50" alt="Weather Icon" />
+            <p>31°</p>
+          </div>
+          <div class="hourly-container">
+            <h2>Now</h2>
+            <img src="https://placehold.co/50x50" alt="Weather Icon" />
+            <p>31°</p>
+          </div>
+
+        </div>
+
+
+
+        
+        <!-- WEEKLY -->
+        <p class="weekly-title">Weekly Updates</p>
+        <div id="weekly">
+          <div class="weekly-container">
+            <div class="week-day">
+              <h2>Monday</h2>
+              <span>Today</span>
+            </div>
+            <img src="https://cdn.meteocons.com/3.0.0-next.10/svg/fill/partly-cloudy-day-drizzle.svg" alt="Weather Icon" />
+            <div class="week-report">
+              <h2>Cloudy</h2>
+              <span>31° / 26°</span>
+            </div>
+          </div>
+
+            <div class="weekly-container">
+            <div class="week-day">
+              <h2>Monday</h2>
+              <span>Today</span>
+            </div>
+            <img src="https://cdn.meteocons.com/3.0.0-next.10/svg/fill/extreme-drizzle.svg" alt="Weather Icon" />
+            <div class="week-report">
+              <h2>Cloudy</h2>
+              <span>31° / 26°</span>
+            </div>
+          </div>
+
+            <div class="weekly-container">
+            <div class="week-day">
+              <h2>Monday</h2>
+              <span>Today</span>
+            </div>
+            <img src="https://cdn.meteocons.com/3.0.0-next.10/svg/fill/thunderstorms-smoke.svg" alt="Weather Icon" />
+            <div class="week-report">
+              <h2>Cloudy</h2>
+              <span>31° / 26°</span>
+            </div>
+          </div>
+
+            <div class="weekly-container">
+            <div class="week-day">
+              <h2>Monday</h2>
+              <span>Today</span>
+            </div>
+            <img src="https://cdn.meteocons.com/3.0.0-next.10/svg/fill/extreme-thunderstorms-mostly-clear-day-sleet.svg" alt="Weather Icon" />
+            <div class="week-report">
+              <h2>Cloudy</h2>
+              <span>31° / 26°</span>
+            </div>
+          </div>
+
+            <div class="weekly-container">
+            <div class="week-day">
+              <h2>Monday</h2>
+              <span>Today</span>
+            </div>
+            <img src="https://cdn.meteocons.com/3.0.0-next.10/svg/fill/solar-eclipse.svg" alt="Weather Icon" />
+            <div class="week-report">
+              <h2>Cloudy</h2>
+              <span>31° / 26°</span>
+            </div>
+          </div>
+
+            <div class="weekly-container">
+            <div class="week-day">
+              <h2>Monday</h2>
+              <span>Today</span>
+            </div>
+            <img src="https://cdn.meteocons.com/3.0.0-next.10/svg/fill/thermometer-alert.svg" alt="Weather Icon" />
+            <div class="week-report">
+              <h2>Cloudy</h2>
+              <span>31° / 26°</span>
+            </div>
+          </div>
+
+            <div class="weekly-container">
+            <div class="week-day">
+              <h2>Monday</h2>
+              <span>Today</span>
+            </div>
+            <img src="https://cdn.meteocons.com/3.0.0-next.10/svg/fill/time-afternoon.svg" alt="Weather Icon" />
+            <div class="week-report">
+              <h2>Cloudy</h2>
+              <span>31° / 26°</span>
+            </div>
+          </div>
+        </div>
+
+        <p class="conditions-title">Current Conditions</p>
+        <!-- CURRENT CONDITIONS -->
+        <div id="current-conditions">
+          <div class="conditions-container">
+            <h2>Humidity</h2>
+            <img src="https://cdn.meteocons.com/3.0.0-next.10/svg/fill/humidity.svg" alt="Humidity Icon" />
+            <h3>78%</h3>
+            <p>Moderate humidity levels.</p>
+          </div>
+
+          <div class="conditions-container">
+            <h2>Wind</h2>
+            <img src="https://cdn.meteocons.com/3.0.0-next.10/svg/fill/wind.svg" alt="Wind Icon" />
+            <h3>18 km/h</h3>
+            <p>Light southwest winds.</p>
+          </div>
+
+          <div class="conditions-container">
+            <h2>UV Index</h2>
+            <img src="https://cdn.meteocons.com/3.0.0-next.10/svg/fill/uv-index.svg" alt="UV Icon" />
+            <h3>7</h3>
+            <p>High UV exposure.</p>
+          </div>
+
+
+          <div class="conditions-container">
+            <h2>Pressure</h2>
+            <img src="https://cdn.meteocons.com/3.0.0-next.10/svg/fill/pressure-high.svg" alt="Pressure Icon" />
+            <h3>1012 hPa</h3>
+            <p>Normal pressure.</p>
+          </div>          
+        </div>
+
+
+        <!-- TOP-CITIES -->
+        <p class="top-cities-title">Top Cities</p>
+        <div id="top-cities">
+          <div class="top-cities-container">
+            <h2>London</h2>
+            <img src="https://cdn.meteocons.com/3.0.0-next.10/svg/fill/partly-cloudy-day-fog.svg" />
+            <p>31°</p>
+          </div>
+
+          <div class="top-cities-container">
+            <h2>New York</h2>
+            <img src="https://cdn.meteocons.com/3.0.0-next.10/svg/fill/overcast-fog.svg" alt="Weather Icon" />
+            <p>32°</p>
+          </div>
+
+          <div class="top-cities-container">
+            <h2>Bejing</h2>
+            <img src="https://cdn.meteocons.com/3.0.0-next.10/svg/fill/overcast-night-sleet.svg" alt="Weather Icon" />
+            <p>33°</p>
+          </div>
+        </div>
+
+  </body>
+</html>
